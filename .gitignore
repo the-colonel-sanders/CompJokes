@@ -1,2 +1,3 @@
 .venv
 .ipynb_checkpoints
+data/dad_jokes.csv
